@@ -1,16 +1,30 @@
-## Hi there 👋
+# Howdy, I'm DanielFernandez197 🧩
 
-<!--
-**DanielFernandez197/DanielFernandez197** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer · learning Indonesian & Ukrainian
 
-Here are some ideas to get you started:
+> Computer engineering student | C++. Exploring compilers and runtimes. Learning French & English. 🎮
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use
+
+- Python & PyTorch, Python & SQL, Python, Go & Rust, Zig, Rust & Linux, Rust, Swift
+
+### A few things about me
+
+- 🌱 Learning Arabic and Hebrew
+- ⚡ Enjoys writing and space
+
+### Currently
+
+- 📚 Learning Python and Lua
+- 🧪 Exploring testing
+
+### Interests
+
+- CLI design
+- automation
+
+_Feel free to reach out if something here resonates._
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
